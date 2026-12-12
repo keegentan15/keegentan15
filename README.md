@@ -24,4 +24,4 @@
 - 🦷 [Senyom](https://senyom.com/)
 - 🦴 [VysioFlow](https://vysioflow.com/)
 - 🐶 [Dachsie](https://dachsie.app/)
-- ✈️ [EightWinds](https://eightwinds.app/)
+- 🌏 [EightWinds](https://eightwinds.app/)
