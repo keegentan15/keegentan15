@@ -1,3 +1,5 @@
+[![@keegentan15's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=keegentan15&theme=0)](https://git-wrapped.com/2026/keegentan15)
+
 # Keegen Tan
 
 👋 Hi, I’m Tan Keegen, usually people will call me Keegen
